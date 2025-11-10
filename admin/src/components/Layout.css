@@ -1,0 +1,120 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: #1a1a1a;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.sidebar-header {
+  padding: 24px;
+  border-bottom: 1px solid #333;
+}
+
+.sidebar-header h2 {
+  color: #6200ee;
+  margin-bottom: 4px;
+  font-size: 24px;
+}
+
+.sidebar-header p {
+  color: #999;
+  font-size: 12px;
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 16px 0;
+}
+
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  padding: 14px 24px;
+  color: #ccc;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.sidebar-nav a:hover {
+  background: #2a2a2a;
+  color: white;
+}
+
+.sidebar-nav a.active {
+  background: #6200ee;
+  color: white;
+}
+
+.sidebar-nav .icon {
+  margin-right: 12px;
+  font-size: 20px;
+}
+
+.sidebar-footer {
+  padding: 20px;
+  border-top: 1px solid #333;
+}
+
+.user-info {
+  margin-bottom: 16px;
+}
+
+.user-name {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.user-role {
+  color: #999;
+  font-size: 12px;
+}
+
+.logout-button {
+  width: 100%;
+  padding: 10px;
+  background: #c33;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.logout-button:hover {
+  background: #a22;
+}
+
+.main-content {
+  flex: 1;
+  margin-left: 260px;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-header {
+  background: white;
+  padding: 20px 32px;
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.top-header h1 {
+  font-size: 24px;
+  color: #333;
+}
+
+.content-area {
+  flex: 1;
+  padding: 32px;
+  background: #f5f5f5;
+}

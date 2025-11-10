@@ -1,0 +1,142 @@
+.transactions-page {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.page-header h2 {
+  color: #333;
+  font-size: 24px;
+}
+
+.date-select {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.commission-card {
+  background: #f0f0f0;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.commission-card h3 {
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.commission-stats {
+  display: flex;
+  gap: 32px;
+}
+
+.commission-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.commission-item .label {
+  font-size: 12px;
+  color: #666;
+}
+
+.commission-item .value {
+  font-size: 20px;
+  font-weight: bold;
+  color: #6200ee;
+}
+
+.transactions-table {
+  overflow-x: auto;
+}
+
+.transactions-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transactions-table th {
+  background: #f5f5f5;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #ddd;
+}
+
+.transactions-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.type-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.type-deposit {
+  background: #d4edda;
+  color: #155724;
+}
+
+.type-withdrawal {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.type-transfer {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.type-escrowhold {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.type-release {
+  background: #d4edda;
+  color: #155724;
+}
+
+.type-commission {
+  background: #e2e3e5;
+  color: #383d41;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status-failed {
+  background: #f8d7da;
+  color: #721c24;
+}

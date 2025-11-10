@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Fintech Wallet",
+    "slug": "fintech-wallet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#6200ee",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fintechwallet.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6200ee"
+      },
+      "package": "com.fintechwallet.app"
+    },
+    "sdkVersion": "54.0.0",
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
